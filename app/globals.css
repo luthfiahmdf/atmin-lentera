@@ -1,26 +1,61 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+/* ===== THEME: Tailwind ===== */
+.tailwind {
+  --background: #f1f5f9;
+  --secondary-background: #ffffff;
+  --foreground: #0f172a;
+  --main-foreground: #0f172a;
+  --main: #f1f5f9;
+  --border: #0f172a;
+  --ring: #0f172a;
+  --overlay: rgba(15, 23, 42, 0.5);
+  --shadow: 4px 4px 0px 0px var(--border);
+  --accent: #06b6d4;
+  --muted: #64748b;
 }
 
 @theme inline {
+  /* Color tokens */
+  --color-main: var(--main);
   --color-background: var(--background);
+  --color-secondary-background: var(--secondary-background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-main-foreground: var(--main-foreground);
+  --color-border: var(--border);
+  --color-overlay: var(--overlay);
+  --color-ring: var(--ring);
+  --color-accent: var(--accent);
+  --color-muted: var(--muted);
+
+  /* Spacing tokens for neo-brutalist hover effect */
+  --spacing-boxShadowX: 4px;
+  --spacing-boxShadowY: 4px;
+  --spacing-reverseBoxShadowX: -4px;
+  --spacing-reverseBoxShadowY: -4px;
+
+  /* Border radius */
+  --radius-base: 0px;
+
+  /* Shadow */
+  --shadow-shadow: var(--shadow);
+
+  /* Font weights */
+  --font-weight-base: 500;
+  --font-weight-heading: 700;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+/* Smooth transitions for theme switching */
+*,
+*::before,
+*::after {
+  transition:
+    background-color 0.3s ease,
+    color 0.3s ease,
+    border-color 0.3s ease,
+    box-shadow 0.3s ease;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-roboto);
 }

@@ -18,6 +18,15 @@
       "agent": "Red Guard",
       "category": "quick",
       "updated_at": "2026-04-26T04:49:30.716Z"
+    },
+    "todo:2": {
+      "task_key": "todo:2",
+      "task_label": "2",
+      "task_title": "Design System Setup (globals.css, Fonts, Theme Tokens)",
+      "session_id": "ses_237de40bcffeClE5a7AVUvtgUF",
+      "agent": "Red Guard",
+      "category": "quick",
+      "updated_at": "2026-04-26T04:55:25.195Z"
     }
   }
 }

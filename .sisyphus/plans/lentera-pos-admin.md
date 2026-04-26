@@ -321,7 +321,7 @@ Wave FINAL (After ALL tasks — 4 parallel reviews, then user okay):
   - Files: `package.json, bun.lock, .env.local, .env.example, .gitignore, .sisyphus/evidence/task-1-*.txt`
   - Pre-commit: `bun install --frozen-lockfile` (verify lockfile)
 
-- [ ] 2. Design System Setup (globals.css, Fonts, Theme Tokens)
+- [x] 2. Design System Setup (globals.css, Fonts, Theme Tokens)
 
   **What to do**:
   - Replace the current `app/globals.css` content with the neo-brutalist design system:
@@ -416,7 +416,7 @@ Wave FINAL (After ALL tasks — 4 parallel reviews, then user okay):
   - Message: `style: setup neo-brutalist design system and fonts`
   - Files: `app/globals.css, app/layout.tsx, lib/utils.ts`
 
-- [ ] 3. Shared Utilities (Axios Instance, Zod Schemas, TypeScript Types)
+- [x] 3. Shared Utilities (Axios Instance, Zod Schemas, TypeScript Types)
 
   **What to do**:
   - Create `lib/axios.ts` — Shared Axios instance:
