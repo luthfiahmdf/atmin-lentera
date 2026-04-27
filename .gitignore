@@ -12,7 +12,9 @@
 
 # testing
 /coverage
-
+/docs
+/.sisyphus
+/.playwright-mcp
 # next.js
 /.next/
 /out/

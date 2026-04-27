@@ -2,10 +2,16 @@
   "active_plan": "C:\\Users\\Gibran Farras\\Downloads\\UPI\\lentera-web\\.sisyphus\\plans\\lentera-pos-admin.md",
   "started_at": "2026-04-26T04:41:10.629Z",
   "session_ids": [
-    "ses_23812defeffey1A3UYu2U9Agoz"
+    "ses_23812defeffey1A3UYu2U9Agoz",
+    "ses_237a89644ffe7w3gnSR2unMMNP",
+    "ses_2370a1bf0ffeqe30v6fqg2gOMV",
+    "ses_236d938fdffe1xjY7uod04W751"
   ],
   "session_origins": {
-    "ses_23812defeffey1A3UYu2U9Agoz": "direct"
+    "ses_23812defeffey1A3UYu2U9Agoz": "direct",
+    "ses_237a89644ffe7w3gnSR2unMMNP": "direct",
+    "ses_2370a1bf0ffeqe30v6fqg2gOMV": "direct",
+    "ses_236d938fdffe1xjY7uod04W751": "direct"
   },
   "plan_name": "lentera-pos-admin",
   "agent": "atlas",
@@ -27,6 +33,51 @@
       "agent": "Red Guard",
       "category": "quick",
       "updated_at": "2026-04-26T04:55:25.195Z"
+    },
+    "todo:4": {
+      "task_key": "todo:4",
+      "task_label": "4",
+      "task_title": "shadcn/ui Init + Re-theme Components to Neo-Brutalist",
+      "session_id": "ses_2379139c9ffe134ob6yK8A04l5",
+      "agent": "Red Guard",
+      "category": "visual-engineering",
+      "updated_at": "2026-04-26T06:35:33.860Z"
+    },
+    "todo:5": {
+      "task_key": "todo:5",
+      "task_label": "5",
+      "task_title": "Auth Flow (NextAuth Config, Login Page, Route Protection)",
+      "session_id": "ses_2374db481ffeIast5bcXaH04Tb",
+      "agent": "Red Guard",
+      "category": "unspecified-high",
+      "updated_at": "2026-04-26T07:33:35.824Z"
+    },
+    "todo:11": {
+      "task_key": "todo:11",
+      "task_label": "11",
+      "task_title": "Cost Price (Harga Pokok) CRUD Page",
+      "session_id": "ses_236d1c3ddffexobJY6Nudz5qwq",
+      "agent": "Red Guard",
+      "category": "unspecified-high",
+      "updated_at": "2026-04-26T09:48:46.931Z"
+    },
+    "todo:12": {
+      "task_key": "todo:12",
+      "task_label": "12",
+      "task_title": "Cost Price Ingredients (Bahan HPP) CRUD Page",
+      "session_id": "ses_236ccee5cffe7HS5g4g4vk5CyY",
+      "agent": "Red Guard",
+      "category": "unspecified-high",
+      "updated_at": "2026-04-26T09:54:25.278Z"
+    },
+    "final-wave:f1": {
+      "task_key": "final-wave:f1",
+      "task_label": "F1",
+      "task_title": "**Plan Compliance Audit** — `oracle`",
+      "session_id": "ses_236b8c3aaffe0Xkl5A80GLM3Z8",
+      "agent": "Red Guard",
+      "category": "deep",
+      "updated_at": "2026-04-26T10:30:54.563Z"
     }
   }
 }

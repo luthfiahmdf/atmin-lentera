@@ -9,8 +9,8 @@ const instance = axios.create({
 instance.interceptors.request.use(
   async (config) => {
     const session = await getSession();
-    if (session && 'accessToken' in session) {
-      config.headers.Authorization = `Bearer ${(session as any).accessToken}`;
+    if (session && "accessToken" in session) {
+      config.headers.Authorization = `Bearer ${(session as { accessToken: string }).accessToken}`;
     }
     return config;
   },
